@@ -330,6 +330,107 @@ font-size:20px;
 .shortcut-button:hover{
 transform:scale(1.08);
 }
+
+/* スマホ用（画面の幅が768px以下のときだけ） */
+
+@media (max-width:768px){
+
+body{
+display:flex;
+flex-direction:column;
+align-items:center;
+min-height:100vh;
+padding:30px 20px 270px;
+}
+
+.background{
+min-height:100%;
+}
+
+/* 中身とボタンを1列に並べる */
+.container{
+display:contents;
+}
+
+.decoration,.main-text,.message,.menu,.credit,.song-row{
+position:relative;
+z-index:20;
+text-align:center;
+}
+
+.decoration{
+margin-bottom:15px;
+}
+
+.emoji{
+font-size:2rem;
+}
+
+.main-text{
+font-size:min(9vw,3.5rem);
+white-space:nowrap;
+margin-bottom:15px;
+}
+
+.message{
+font-size:min(4vw,1.4rem);
+white-space:nowrap;
+}
+
+.menu{
+order:1;
+right:auto;
+top:auto;
+width:100%;
+max-width:420px;
+margin-top:30px;
+gap:14px;
+}
+
+.menu a,
+.menu a.small-menu{
+padding:16px 20px;
+font-size:18px;
+}
+
+.credit{
+order:2;
+width:100%;
+max-width:420px;
+margin-top:40px;
+padding:15px;
+font-size:1rem;
+}
+
+.song-row{
+order:3;
+gap:15px;
+margin:30px 0 0;
+}
+
+.song-number,.song-title{
+font-size:1.4rem;
+}
+
+/* 女の子2人はページの一番下に並べる */
+.girl{
+position:absolute;
+left:0;
+bottom:10px;
+width:165px;
+height:240px;
+object-fit:cover;
+object-position:left;
+}
+
+.small{
+position:absolute;
+right:0;
+bottom:10px;
+width:190px;
+}
+
+}
 </style>
 
 </head>
